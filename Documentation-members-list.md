@@ -1,3 +1,6 @@
+## Leaders
+* Ando, Joshua
+* Lingling, Ramon Benedick
 ## Figma Designers `DONE`
  * Aira Fugen
  * Aubrey Mae Villareal
