@@ -1,20 +1,21 @@
 ## Leaders
 * Ando, Joshua
 * Lingling, Ramon Benedick
+
 ## Figma Designers `DONE`
- * Aira Fugen +1
- * Aubrey Mae Villareal +1
- * Mary Kierine Go +1
- * Rizalyn Mance +1
- * Meliza Bande +1
+ * [x] Aira Fugen 
+ * [x] Aubrey Mae Villareal 
+ * [x] Mary Kierine Go 
+ * [x] Rizalyn Mance 
+ * [x] Meliza Bande 
 
 
 ## Frontend Development in MVC
-* Ace Lapan +1 
-* Marc Angelo Arnaldo +1
-* Kate Ashley Valdez +1
+* [x] Ace Lapan 
+* [x] Marc Angelo Arnaldo 
+* [x] Kate Ashley Valdez 
 * Shanna Perdon 
-* Alexis Greko +1
+* [x] Alexis Grek
 * John Gaylord Mantal
 * Laiza Torralba
 * Kaye Darleene Gatmaitan
