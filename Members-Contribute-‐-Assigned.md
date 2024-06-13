@@ -23,5 +23,5 @@
 
 ## MVC Backend in MVC Contribute
 * Chirstian Tagumpay
-* Aerica Arandia 
+* [x] Aerica Arandia 
 * Matthew Arciaga
