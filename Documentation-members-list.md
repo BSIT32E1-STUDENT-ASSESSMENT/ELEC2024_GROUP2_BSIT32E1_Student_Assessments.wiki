@@ -2,7 +2,7 @@
 * Ando, Joshua
 * Lingling, Ramon Benedick
 
-## Figma Designers `DONE`
+## Figma Designers
  * [x] Aira Fugen 
  * [x] Aubrey Mae Villareal 
  * [x] Mary Kierine Go 
