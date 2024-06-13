@@ -12,6 +12,7 @@
 
 ## Frontend Development in MVC
 * [x] Ace Lapan 
+* [x] Meliza Bande 
 * [x] Marc Angelo Arnaldo 
 * [x] Kate Ashley Valdez 
 * Shanna Perdon 
