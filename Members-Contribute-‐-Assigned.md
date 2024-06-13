@@ -2,7 +2,7 @@
 * Ando, Joshua
 * Lingling, Ramon Benedick
 
-## Figma Designers
+## Figma Design Contribute
  * [x] Aira Fugen 
  * [x] Aubrey Mae Villareal 
  * [x] Mary Kierine Go 
@@ -10,7 +10,7 @@
  * [x] Meliza Bande 
 
 
-## Frontend Development in MVC
+## Frontend Development in MVC Contribute
 * [x] Ace Lapan 
 * [x] Meliza Bande 
 * [x] Marc Angelo Arnaldo 
@@ -21,7 +21,7 @@
 * Laiza Torralba
 * Kaye Darleene Gatmaitan
 
-## MVC Backend in MVC
+## MVC Backend in MVC Contribute
 * Chirstian Tagumpay
 * Aerica Arandia 
 * Matthew Arciaga
