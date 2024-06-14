@@ -18,8 +18,8 @@
 * Shanna Perdon 
 * [x] Alexis Grek
 * John Gaylord Mantal
-* Laiza Torralba
-* Kaye Darleene Gatmaitan
+* [x] Laiza Torralba
+* [x] Kaye Darleene Gatmaitan
 
 ## MVC Backend in MVC Contribute
 * [x] Chirstian Tagumpay
