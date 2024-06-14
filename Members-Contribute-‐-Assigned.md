@@ -22,6 +22,6 @@
 * Kaye Darleene Gatmaitan
 
 ## MVC Backend in MVC Contribute
-* Chirstian Tagumpay
+* [x] Chirstian Tagumpay
 * [x] Aerica Arandia 
-* Matthew Arciaga
+* [x] Matthew Arciaga
