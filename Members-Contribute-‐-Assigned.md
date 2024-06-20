@@ -15,7 +15,7 @@
 * [x] Meliza Bande 
 * [x] Marc Angelo Arnaldo 
 * [x] Kate Ashley Valdez 
-* Shanna Perdon 
+* [x] Shanna Perdon 
 * [x] Alexis Grek
 * John Gaylord Mantal
 * [x] Laiza Torralba
