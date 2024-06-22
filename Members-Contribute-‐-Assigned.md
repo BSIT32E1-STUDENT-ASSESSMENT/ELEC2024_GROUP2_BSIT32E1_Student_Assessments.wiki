@@ -17,7 +17,7 @@
 * [x] Kate Ashley Valdez 
 * [x] Shanna Perdon 
 * [x] Alexis Grek
-* John Gaylord Mantal
+* [x] John Gaylord Mantal
 * [x] Laiza Torralba
 * [x] Kaye Darleene Gatmaitan
 
